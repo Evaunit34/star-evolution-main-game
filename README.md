@@ -7,6 +7,8 @@ A modular hex-grid strategy wargame for the browser, based on the Star Evolution
 ## Play
 
 Open `star_evolution.html` in a modern desktop browser (Chrome, Edge or Firefox with WebGL). Mouse and keyboard are the main way to play. Mobile is not the target of this build.
+Use this URL to test the game: https://evaunit34.github.io/star-evolution-main-game/ 
+Game is WIP expect bugs and revisions.
 
 ## Modes
 
